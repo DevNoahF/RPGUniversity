@@ -11,7 +11,7 @@ public interface IUserService
     
     public List<User> GetAllUsers();
 
-    public User GetById(int id);
+    public User GetById(Guid id);
 
     public void Update( UserUpdateRequestDTO dto);
 

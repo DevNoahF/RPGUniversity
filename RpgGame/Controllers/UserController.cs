@@ -27,7 +27,7 @@ public class UserController : ControllerBase
     }
 
     [HttpGet("{id}")]
-    public IActionResult GetUserById(int id)
+    public IActionResult GetUserById(Guid id)
     {
         User user = _userService.GetById(id);
         return Ok(user);
